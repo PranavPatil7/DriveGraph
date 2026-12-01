@@ -1,4 +1,4 @@
-# RouteApplication
+# DriveGraph
 A C++ application that calculates and renders a route, using [OpenStreetMap](https://www.openstreetmap.org/) map data.
 
 ![Image of Athens, Greece](https://raw.githubusercontent.com/lazaros-katiniotis/RouteApplication/master/example.png)
